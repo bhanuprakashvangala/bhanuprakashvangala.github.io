@@ -1,6 +1,6 @@
 # Bhanu Prakash Vangala — academic portfolio
 
-A simple, responsive Jekyll website hosted on GitHub Pages. The main pages use plain HTML and CSS: no JavaScript, web fonts, framework, or build-time Node dependencies are needed for the portfolio.
+A simple, responsive Jekyll website hosted on GitHub Pages. The main pages use plain HTML and CSS: no web fonts, framework, or build-time Node dependencies are needed for the portfolio. The only script is the Google Analytics tag (`_includes/analytics.html`), which every page loads from `_layouts/default.html` using `google_analytics_id` in `_config.yml`. Set `analytics: false` in a page's front matter to leave it out.
 
 ## Updating content
 
